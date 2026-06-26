@@ -1,0 +1,25 @@
+{
+  "name": "tanav-portfolio",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Tanav's NYU Stern Portfolio - Cinematic Dark Mode Experience",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "lucide-react": "^0.453.0",
+    "framer-motion": "^12.23.22"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.4",
+    "@tailwindcss/vite": "^4.1.3",
+    "tailwindcss": "^4.1.14",
+    "vite": "^7.1.7",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47"
+  }
+}

@@ -1,8 +1,8 @@
-# Tanav's Portfolio
+# ItsNeverThatEasy's Portfolio
 
-A cinematic, dark-mode portfolio website showcasing my journey as a curious, driven builder aiming for NYU Stern.
+Welcome to the official GitHub page for **ItsNeverThatEasy**. Below you'll find the overview, tech stack, and setup guide for the portfolio website.
 
-## 🚀 Features
+## Features
 
 - **Dark Mode Design** - Sleek, modern aesthetic with cinematic animations
 - **Responsive Layout** - Works seamlessly on all devices
@@ -10,15 +10,15 @@ A cinematic, dark-mode portfolio website showcasing my journey as a curious, dri
 - **Fast Performance** - Built with Vite for lightning-fast builds
 - **GitHub Pages Ready** - Automatic deployment with GitHub Actions
 
-## 📋 Sections
+## Sections
 
 - **Hero** - Eye-catching introduction with call-to-action
-- **About** - My story, the "pusher mentality," and what drives me
-- **Achievements** - Academic, leadership, and technical accomplishments
-- **Projects** - 3D modeling, DECA, competitions, and more
-- **Contact** - Easy ways to reach out (Instagram, Email, WhatsApp)
+- **About** - The story behind ItsNeverThatEasy, tech curiosity, and what drives the builds
+- **Achievements** - Technical milestones, creative builds, and channel highlights
+- **Projects** - Coding & dev builds, 3D modeling, UI/UX design, modding, jailbreaking, and tech experiments
+- **Contact** - Easy ways to reach out (YouTube, Discord, Twitter, Instagram)
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **React 19** - UI library
 - **Vite** - Build tool
@@ -26,12 +26,12 @@ A cinematic, dark-mode portfolio website showcasing my journey as a curious, dri
 - **Framer Motion** - Animations
 - **Lucide React** - Icons
 
-## 📦 Installation
+## Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/tanav-portfolio.git
-cd tanav-portfolio
+git clone [https://github.com/swyqqe-coder/portfolio.git](https://github.com/swyqqe-coder/portfolio.git)
+cd portfolio
 
 # Install dependencies
 pnpm install
@@ -41,36 +41,3 @@ pnpm dev
 
 # Build for production
 pnpm build
-```
-
-## 🌐 Deployment
-
-This portfolio is automatically deployed to GitHub Pages on every push to the `main` branch using GitHub Actions.
-
-**Live URL:** `https://yourusername.github.io/tanav-portfolio`
-
-## 📝 Customization
-
-- Update contact links in `src/components/Contact.jsx`
-- Modify content in individual component files
-- Customize colors in `tailwind.config.js`
-- Add your own images/placeholders
-
-## 🎨 Design Philosophy
-
-**Organic Environmental Design** with:
-- Cinematic animations and smooth transitions
-- Dark mode as primary theme
-- Minimal but bold aesthetic
-- Navy, black, and white color palette
-- Chill, relaxed vibe
-
-## 📧 Contact
-
-- Instagram: [@itseileenyang](https://instagram.com/itseileenyang)
-- Email: your-email@example.com
-- WhatsApp: +1 (XXX) XXX-XXXX
-
----
-
-Built with curiosity and drive. 🚀
